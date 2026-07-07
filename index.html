@@ -10,6 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=BBH+Sans+Bartle&family=BBH+Sans+Bogle&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
     <link rel="icon" href="assets/images/dragon-2.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
@@ -30,20 +31,38 @@
         <p>ONEI ESPORT | ID</p>
       </div>
       <div class="navbar">
-        <a href="">Home</a>
-        <a href="">About</a>
-        <a href="">Roster</a>
-        <a href="">Journey</a>
-        <a href="">Highlight</a>
-        <a href="">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#roster">Roster</a>
+        <a href="#journey">Journey</a>
+        <a href="#highlight">Highlight</a>
+        <a href="#contact">Contact</a>
       </div>
       <div class="button-nav">
-        <a href="" class="m">Merchandise</a>
+        <a href="merchandise.html" class="m">Merchandise</a>
         <p>|</p>
-        <a href="" class="r">Recruitment</a>
+        <a href="recruitment.html" class="r">Recruitment</a>
+      </div>
+      <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
       </div>
     </nav>
-    <section class="container-header">
+    <div class="mobile-overlay" id="mobileOverlay">
+      <div class="mobile-overlay-inner">
+        <a href="#home"><i class="fas fa-home"></i> Home</a>
+        <a href="#about"><i class="fas fa-info-circle"></i> About</a>
+        <a href="#roster"><i class="fas fa-users"></i> Roster</a>
+        <a href="#journey"><i class="fas fa-road"></i> Journey</a>
+        <a href="#highlight"><i class="fas fa-trophy"></i> Highlight</a>
+        <a href="#contact"><i class="fas fa-envelope"></i> Contact</a>
+        <div class="mobile-divider"></div>
+        <a href="merchandise.html"><i class="fas fa-tshirt"></i> Merchandise</a>
+        <a href="recruitment.html"><i class="fas fa-user-plus"></i> Recruitment</a>
+      </div>
+    </div>
+    <section class="container-header" id="home">
       <div class="bg-text">
         <h1>ONEI</h1>
       </div>
@@ -55,7 +74,7 @@
       </div>
     </section>
     <main>
-      <section class="about-container">
+      <section class="about-container" id="about">
         <h1>ABOUT US</h1>
         <div class="about-title">
           <div class="about-content">
@@ -80,126 +99,522 @@
           </div>
         </div>
       </section>
-      <section class="roster-container">
+      <section class="roster-container" id="roster">
         <h1>OUR ROSTER</h1>
         <div class="roster-card-container">
-          <div class="roster-card">
+          <div class="roster-card" data-player="kazesu">
             <img src="assets/images/fareza-removebg.png" alt="" />
-            <h2>KingFrZz</h2>
+            <h2>KazeSsy</h2>
             <h3>Mid Laner</h3>
             <p>Aggressive Laning Phase</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="rapztorative">
             <img src="assets/images/rafi.png" alt="" />
-            <h2>Rapzz</h2>
+            <h2>Rapztorative</h2>
             <h3>Jungler</h3>
             <p>Deadly Finisher</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="vanzz">
             <img src="assets/images/devan.png" alt="" />
             <h2>Vanzz</h2>
             <h3>EXP Laner / Roamer</h3>
             <p>Sandbagger</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="maxmayfield">
             <img src="assets/images/habibi.png" alt="" />
-            <h2>Babyznkk</h2>
+            <h2>Max Mayfield</h2>
             <h3>Jungler</h3>
             <p>High Mechanic Playing</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="lucyna">
             <img src="assets/images/ervan.png" alt="" />
             <h2>Lucyna</h2>
             <h3>Exp Laner</h3>
             <p>Backline Breaker</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="kamarastar">
             <img src="assets/images/fanel.png" alt="" />
             <h2>Kamarastar</h2>
             <h3>Roamer</h3>
             <p>Perfect Initiator</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="qwerty">
             <img src="assets/images/niko.png" alt="" />
             <h2>Qwerty</h2>
             <h3>Exp Laner / Roamer</h3>
             <p>Frontline Breaker</p>
           </div>
-          <div class="roster-card">
+          <div class="roster-card" data-player="ryyl">
             <img
               src="assets/images/niko.png"
               style="visibility: hidden"
-              alt="Foto Player REVA_RA"
+              alt="Foto Player Ryyl"
             />
-            <h2>REVA_RA</h2>
+            <h2>Ryyl</h2>
             <h3>Gold Laner</h3>
             <p>Frontline Breaker</p>
           </div>
         </div>
       </section>
-      <section class="journey-container">
+      <section class="journey-container" id="journey">
         <h1>The Journey</h1>
         <div class="journey-content-container">
           <div class="timeline">
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>Januari 2023</h3>
+                <div><span class="date-badge">Januari 2023</span></div>
+                <h3>Berdirinya ONEI Esports</h3>
                 <p>
                   ONEI Esports resmi terbentuk oleh sekelompok pemain Mobile
-                  Legends dari Cilacap.
+                  Legends berbakat dari Cilacap. Berawal dari bermain bersama,
+                  mimpi untuk bersaing di level yang lebih tinggi mulai terbentuk.
                 </p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>Maret 2023</h3>
+                <div><span class="date-badge">Maret 2023</span></div>
+                <h3>Debut Turnamen Pertama</h3>
                 <p>
-                  Mengikuti turnamen lokal pertama dan berhasil masuk semifinal.
+                  Mengikuti turnamen lokal pertama dan berhasil masuk babak
+                  semifinal. Pengalaman berharga yang mengasah mental juara tim.
                 </p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>Juni 2023</h3>
-                <p>Meraih juara 1 di Turnamen Regional Jawa Tengah.</p>
+                <div><span class="date-badge">Juni 2023</span></div>
+                <h3>Juara Regional Jawa Tengah</h3>
+                <p>
+                  Meraih juara 1 di Turnamen Regional Jawa Tengah. Kemenangan
+                  ini menjadi bukti bahwa ONEI layak diperhitungkan di kancah
+                  esports MLBB.
+                </p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>September 2023</h3>
-                <p>Resmi bergabung dalam liga komunitas nasional.</p>
+                <div><span class="date-badge">September 2023</span></div>
+                <h3>Liga Komunitas Nasional</h3>
+                <p>
+                  Resmi bergabung dalam liga komunitas nasional, membuka jalan
+                  menuju persaingan yang lebih kompetitif dan pengakuan yang
+                  lebih luas.
+                </p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>Februari 2024</h3>
-                <p>Meluncurkan merchandise resmi pertama ONEI Esports.</p>
+                <div><span class="date-badge">Februari 2024</span></div>
+                <h3>Merchandise Resmi</h3>
+                <p>
+                  Meluncurkan merchandise resmi pertama ONEI Esports sebagai
+                  bentuk eksistensi dan kebanggaan tim di mata para penggemar.
+                </p>
               </div>
             </div>
             <div class="timeline-item">
               <div class="timeline-dot"></div>
               <div class="timeline-content">
-                <h3>Oktober 2025</h3>
+                <div><span class="date-badge">Oktober 2025</span></div>
+                <h3>Persiapan Turnamen Nasional</h3>
                 <p>
                   Bersiap mengikuti turnamen tingkat nasional dengan roster
-                  terbaru.
+                  terbaru yang lebih solid dan strategi yang lebih matang.
                 </p>
               </div>
             </div>
           </div>
         </div>
       </section>
+      <section class="highlight-container" id="highlight">
+        <h1>Match Highlights</h1>
+        <div class="highlight-grid">
+          <div class="match-card fade-in">
+            <div class="tournament-name">MPL Preseason</div>
+            <div class="opponent">VS Alpha Esports</div>
+            <div class="score">2 - 1</div>
+            <div class="match-date">15 Januari 2026</div>
+            <div class="result-badge win">WIN</div>
+          </div>
+          <div class="match-card fade-in">
+            <div class="tournament-name">Regional Qualifier</div>
+            <div class="opponent">VS DragonX</div>
+            <div class="score">2 - 0</div>
+            <div class="match-date">22 Februari 2026</div>
+            <div class="result-badge win">WIN</div>
+          </div>
+          <div class="match-card fade-in">
+            <div class="tournament-name">Weekly Championship</div>
+            <div class="opponent">VS Storm Gaming</div>
+            <div class="score">1 - 2</div>
+            <div class="match-date">10 Maret 2026</div>
+            <div class="result-badge lose">LOSE</div>
+          </div>
+          <div class="match-card fade-in">
+            <div class="tournament-name">Quarterfinal</div>
+            <div class="opponent">VS Nightmare Esports</div>
+            <div class="score">3 - 0</div>
+            <div class="match-date">5 April 2026</div>
+            <div class="result-badge win">WIN</div>
+          </div>
+          <div class="match-card fade-in">
+            <div class="tournament-name">Semifinal</div>
+            <div class="opponent">VS Phantom Esports</div>
+            <div class="score">2 - 3</div>
+            <div class="match-date">18 April 2026</div>
+            <div class="result-badge lose">LOSE</div>
+          </div>
+          <div class="match-card fade-in">
+            <div class="tournament-name">3rd Place Match</div>
+            <div class="opponent">VS Elite Five</div>
+            <div class="score">3 - 1</div>
+            <div class="match-date">26 April 2026</div>
+            <div class="result-badge win">WIN</div>
+          </div>
+        </div>
+      </section>
+      <section class="contact-container" id="contact">
+        <h1>Contact Us</h1>
+        <div class="contact-wrapper">
+          <div class="contact-form fade-in">
+            <form>
+              <div class="form-group">
+                <label for="name">Nama</label>
+                <input type="text" id="name" placeholder="Masukkan nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Masukkan email Anda" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subjek</label>
+                <input type="text" id="subject" placeholder="Subjek pesan" />
+              </div>
+              <div class="form-group">
+                <label for="message">Pesan</label>
+                <textarea id="message" placeholder="Tulis pesan Anda di sini..." required></textarea>
+              </div>
+              <button type="submit" class="submit-btn">Kirim Pesan</button>
+            </form>
+          </div>
+          <div class="contact-info fade-in">
+            <h3>Get In Touch</h3>
+            <p><i class="fas fa-map-marker-alt"></i> Cilacap, Jawa Tengah</p>
+            <p><i class="fas fa-envelope"></i> onei.esports@example.com</p>
+            <p><i class="fas fa-phone"></i> +62 812-3456-7890</p>
+            <p><i class="fas fa-clock"></i> Mon - Sat: 09:00 - 21:00</p>
+            <div class="contact-social">
+              <a href=""><img src="assets/images/icons8-instagram-50.png" alt="Instagram" /></a>
+              <a href=""><img src="assets/images/icons8-tiktok-50.png" alt="TikTok" /></a>
+              <a href=""><img src="assets/images/icons8-facebook-50.png" alt="Facebook" /></a>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
+    <div class="modal-overlay" id="playerModal">
+      <div class="modal-content">
+        <button class="modal-close" id="modalClose"><i class="fas fa-times"></i></button>
+        <div class="modal-left">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-right">
+          <div class="modal-name" id="modalName"></div>
+          <div class="modal-role" id="modalRole"></div>
+          <div class="modal-tagline" id="modalTagline"></div>
+          <div class="modal-stats">
+            <div class="modal-stat">
+              <div class="stat-label">Age</div>
+              <div class="stat-value" id="modalAge"></div>
+            </div>
+            <div class="modal-stat">
+              <div class="stat-label">K / D / A</div>
+              <div class="stat-value" id="modalKda"></div>
+            </div>
+            <div class="modal-stat">
+              <div class="stat-label">Hero</div>
+              <div class="stat-value" id="modalHero"><i class="fas fa-crosshairs"></i></div>
+            </div>
+            <div class="modal-stat">
+              <div class="stat-label">Win Rate</div>
+              <div class="stat-value" id="modalWinrate"><i class="fas fa-chart-line"></i></div>
+            </div>
+          </div>
+          <div class="modal-achievements">
+            <h4>Achievements</h4>
+            <ul id="modalAchievements"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-content">
+        <div class="footer-brand">
+          <img src="assets/images/dragon-2.png" alt="ONEI Esport" />
+          <h3>ONEI ESPORT | ID</h3>
+          <p>
+            Tim Mobile Legends: Bang Bang profesional dari Cilacap. Berjuang
+            dengan semangat, bermain dengan hati. Satu tujuan, satu kemenangan.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#home">Home</a>
+          <a href="#about">About Us</a>
+          <a href="#roster">Roster</a>
+          <a href="#journey">Journey</a>
+          <a href="#highlight">Highlight</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-socials">
+          <h4>Follow Us</h4>
+          <div class="social-row">
+            <a href=""><img src="assets/images/icons8-instagram-50.png" alt="Instagram" /></a>
+            <a href=""><img src="assets/images/icons8-tiktok-50.png" alt="TikTok" /></a>
+            <a href=""><img src="assets/images/icons8-facebook-50.png" alt="Facebook" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 <a href="">ONEI Esport</a> | ID. All rights reserved.</p>
+        <p>Built with passion by ONEI Team</p>
+      </div>
+    </footer>
     <script>
+      const players = {
+        kazesu: {
+          name: "KazeSsy",
+          img: "assets/images/fareza-removebg.png",
+          role: "Mid Laner",
+          tagline: '"Aggressive Laning Phase — never back down"',
+          age: 20,
+          kda: "5.2 / 2.1 / 8.3",
+          hero: "Ling",
+          winrate: "72%",
+          achievements: [
+            "MVP Turnamen Regional Jateng 2023",
+            "Best Mid Laner MPL Preseason 2026",
+            "40+ turret destroyed this season",
+          ],
+        },
+        rapztorative: {
+          name: "Rapztorative",
+          img: "assets/images/rafi.png",
+          role: "Jungler",
+          tagline: '"Deadly Finisher — strike at the perfect moment"',
+          age: 19,
+          kda: "8.1 / 3.0 / 4.5",
+          hero: "Hayabusa",
+          winrate: "68%",
+          achievements: [
+            "Top Jungler Regional Qualifier 2026",
+            "Most Kills in a single match (16)",
+            "Lord steal specialist",
+          ],
+        },
+        vanzz: {
+          name: "Vanzz",
+          img: "assets/images/devan.png",
+          role: "EXP Laner / Roamer",
+          tagline: '"Sandbagger — I take the hits so you don\'t have to"',
+          age: 21,
+          kda: "3.5 / 4.2 / 10.1",
+          hero: "Chou",
+          winrate: "65%",
+          achievements: [
+            "Best Setup Player Award 2024",
+            "Highest Assist Ratio in team",
+            "5+ man CC chain specialist",
+          ],
+        },
+        maxmayfield: {
+          name: "Max Mayfield",
+          img: "assets/images/habibi.png",
+          role: "Jungler",
+          tagline: '"High Mechanic Playing — outplay is my middle name"',
+          age: 18,
+          kda: "7.8 / 2.5 / 5.2",
+          hero: "Lancelot",
+          winrate: "75%",
+          achievements: [
+            "Youngest player in roster",
+            "Mechanical God — 200+ match MVP",
+            "Rising Star Weekly Championship 2026",
+          ],
+        },
+        lucyna: {
+          name: "Lucyna",
+          img: "assets/images/ervan.png",
+          role: "Exp Laner",
+          tagline: '"Backline Breaker — I\'ll find a way to reach you"',
+          age: 20,
+          kda: "4.8 / 3.1 / 7.6",
+          hero: "Paquito",
+          winrate: "70%",
+          achievements: [
+            "Solo kill leader in 2025 season",
+            "Best Split Push Player",
+            "3x Player of the Match in playoffs",
+          ],
+        },
+        kamarastar: {
+          name: "Kamarastar",
+          img: "assets/images/fanel.png",
+          role: "Roamer",
+          tagline: '"Perfect Initiator — I set the tempo of every fight"',
+          age: 19,
+          kda: "2.1 / 5.8 / 12.4",
+          hero: "Atlas",
+          winrate: "71%",
+          achievements: [
+            "Best Roamer Regional 2025",
+            "Highest teamfight participation (92%)",
+            "Vision control master",
+          ],
+        },
+        qwerty: {
+          name: "Qwerty",
+          img: "assets/images/niko.png",
+          role: "EXP Laner / Roamer",
+          tagline: '"Frontline Breaker — the wall that never falls"',
+          age: 22,
+          kda: "4.5 / 3.8 / 9.2",
+          hero: "Ruby",
+          winrate: "66%",
+          achievements: [
+            "Veteran player — most experienced on team",
+            "Best damage sponge award",
+            "Captain of the team since 2023",
+          ],
+        },
+        ryyl: {
+          name: "Ryyl",
+          img: "assets/images/niko.png",
+          role: "Gold Laner",
+          tagline: '"Frontline Breaker — precision never fails"',
+          age: 19,
+          kda: "6.2 / 2.8 / 7.1",
+          hero: "Beatrix",
+          winrate: "69%",
+          achievements: [
+            "Highest Gold Per Minute in team",
+            "Newest addition to ONEI roster",
+            "Promising talent — 80% first blood rate",
+          ],
+        },
+      };
+
+      // Navbar scroll effect
       window.addEventListener("scroll", () => {
         document
           .querySelector("nav")
-          .classList.toggle("scrolled", window.scrollY > 30);
+          .classList.toggle("scrolled", window.scrollY > 5);
+      });
+
+      // Hamburger menu toggle
+      const hamburger = document.getElementById("hamburger");
+      const overlay = document.getElementById("mobileOverlay");
+      const overlayInner = overlay.querySelector(".mobile-overlay-inner");
+      const overlayLinks = overlayInner.querySelectorAll("a");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        overlay.classList.toggle("active");
+      });
+
+      overlay.addEventListener("click", (e) => {
+        if (!overlayInner.contains(e.target)) {
+          hamburger.classList.remove("active");
+          overlay.classList.remove("active");
+        }
+      });
+
+      overlayLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburger.classList.remove("active");
+          overlay.classList.remove("active");
+        });
+      });
+
+      // Player Modal
+      const modalOverlay = document.getElementById("playerModal");
+      const modalClose = document.getElementById("modalClose");
+      const modalImg = document.getElementById("modalImg");
+      const modalName = document.getElementById("modalName");
+      const modalRole = document.getElementById("modalRole");
+      const modalTagline = document.getElementById("modalTagline");
+      const modalAge = document.getElementById("modalAge");
+      const modalKda = document.getElementById("modalKda");
+      const modalHero = document.getElementById("modalHero");
+      const modalWinrate = document.getElementById("modalWinrate");
+      const modalAchievements = document.getElementById("modalAchievements");
+
+      document.querySelectorAll(".roster-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          const key = card.dataset.player;
+          const data = players[key];
+          if (!data) return;
+
+          modalImg.src = data.img;
+          modalName.textContent = data.name;
+          modalRole.textContent = data.role;
+          modalTagline.textContent = data.tagline;
+          modalAge.textContent = data.age;
+          modalKda.textContent = data.kda;
+          modalHero.innerHTML = `<i class="fas fa-crosshairs"></i> ${data.hero}`;
+          modalWinrate.innerHTML = `<i class="fas fa-chart-line"></i> ${data.winrate}`;
+          modalAchievements.innerHTML = data.achievements
+            .map((a) => `<li>${a}</li>`)
+            .join("");
+
+          modalOverlay.classList.add("active");
+          document.body.style.overflow = "hidden";
+        });
+      });
+
+      const closeModal = () => {
+        modalOverlay.classList.remove("active");
+        document.body.style.overflow = "";
+      };
+
+      modalClose.addEventListener("click", closeModal);
+      modalOverlay.addEventListener("click", (e) => {
+        if (e.target === modalOverlay) closeModal();
+      });
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeModal();
+      });
+
+      // Intersection Observer for scroll animations
+      const observerOptions = {
+        threshold: 0.15,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".timeline-item").forEach((item) => {
+        observer.observe(item);
+      });
+
+      document.querySelectorAll(".fade-in").forEach((el) => {
+        observer.observe(el);
+      });
+
+      document.querySelectorAll(".match-card").forEach((card, index) => {
+        card.style.transitionDelay = `${index * 0.1}s`;
       });
     </script>
   </body>
